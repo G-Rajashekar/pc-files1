@@ -1,0 +1,7 @@
+
+CUST_ID,SRC_SYSTEM,LAST_UPDATE_DATE,FIRST_NAME,LAST_NAME,HOSPITAL_NAME,CUSTOMER_TYPE,ADDR_LINE_1,ADDR_LINE_2,CITY,STATE,ZIP_CODE,ID_NUMBER,ID_TYPE
+B-2001,SRC2,4/22/2026,Aarav,Shah,CityCare Clinic,Practitioner,101 Alpha Street,null,Pune,Maharashtra,411001,NPI900001,NPI
+B-2002,SRC2,4/22/2026,Priya,Nair,Lakeview Medical,Practitioner,202 Beta Road,Near Mall,Pune,Maharashtra,411004,NPI900002,NPI
+B-2003,SRC2,4/22/2026,Rohan,Malhotra,Metro Health Center,Practitioner,303 Gamma Avenue,null,Bengaluru,Karnataka,560037,NPI900003,NPI
+B-2004,SRC2,4/22/2026,null,null,BlueCross Hospital,Hospital,900 Health Park,Main Campus,Mumbai,Maharashtra,400001,MH-44444,STATE_LICENSE
+B-2005,SRC2,4/22/2026,Neel,Joshi,null,Practitioner,404 Delta Lane,null,Pune,Maharashtra,411033,NPI900004,NPI

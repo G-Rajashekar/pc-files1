@@ -1,0 +1,7 @@
+
+CUST_ID,SRC_SYSTEM,LAST_UPDATE_DATE,FIRST_NAME,LAST_NAME,HOSPITAL_NAME,CUSTOMER_TYPE,ADDR_LINE_1,ADDR_LINE_2,CITY,STATE,ZIP_CODE,ID_NUMBER,ID_TYPE
+C-3002,SRC3,4/22/2026,null,null,Lakeview Medical,Hospital,202 Beta Road,Near Mall,Pune,Maharashtra,411004,MH-22222,STATE_LICENSE
+C-3003,SRC3,4/22/2026,null,null,Sunrise Diagnostics,Hospital,777 Sunrise Blvd,null,Hyderabad,Telangana,500081,TS-33333,STATE_LICENSE
+C-3004,SRC3,4/22/2026,null,null,Metro Health Center,Hospital,303 Gamma Avenue,null,Bengaluru,Karnataka,560037,KA-44444,STATE_LICENSE
+C-3005,SRC3,4/22/2026,null,null,CityCare Clinic,Hospital,101 Alpha Street,null,Pune,Maharashtra,411001,MH-55555,STATE_LICENSE
+
